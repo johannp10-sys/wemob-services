@@ -225,8 +225,8 @@ body{padding-bottom:calc(65px + env(safe-area-inset-bottom))}.wrap{width:calc(10
 <div class="topbar"><div class="wrap"><span>Burkina Faso · Démo</span><a href="#contacts">Contacter WEMOB ↓</a></div></div>
 <header><div class="wrap mainhead"><a href="#" onclick="home()" class="brand"><img src="assets/foire-wemob.webp" alt="Foire WEMOB" width="114" height="76"></a>
 <form class="search" id="searchForm"><svg><use href="#searchicon"/></svg><input type="search" id="searchInput" placeholder="Produit ou commune…" aria-label="Rechercher"><button>Rechercher</button></form>
-<div class="head-actions"><button class="iconbtn" id="accountButton" onclick="openAuth()" aria-label="Mon compte"><svg><use href="#user"/></svg></button><button class="iconbtn" onclick="showFavorites()" aria-label="Favoris"><svg><use href="#heart"/></svg></button><button class="iconbtn" onclick="openCart()" aria-label="Ma sélection"><svg><use href="#cart"/></svg><span id="cartCount" class="pill-count">0</span></button><button class="btn" onclick="publish()">＋ Publier<span class="label"> une offre</span></button></div></div></header>
-<nav class="nav"><div class="wrap nav-inner"><button class="nav-link" onclick="sectors(true)">☰ &nbsp; Tous les secteurs</button><button class="nav-link" onclick="browse()">Toutes les offres</button><button class="nav-link" onclick="browse(0,'Produit')">Produits</button><button class="nav-link" onclick="browse(0,'Service')">Services</button><button class="nav-link" onclick="browse(0,'','shopsSection')">Vitrines</button><button class="nav-link" onclick="desk(false,'inbox')">Messages</button><button class="nav-link" onclick="ads()">Publicité</button><button class="nav-link" onclick="desk(false)">Espace client</button><button class="nav-link" onclick="desk(true)">Espace commerçant ↗</button></div></nav>
+<div class="head-actions"><button class="iconbtn" id="accountButton" onclick="openAuth()" aria-label="Mon compte"><svg><use href="#user"/></svg></button><button class="iconbtn" onclick="showFavorites()" aria-label="Favoris"><svg><use href="#heart"/></svg></button><button class="iconbtn" onclick="openCart()" aria-label="Ma sélection"><svg><use href="#cart"/></svg><span id="cartCount" class="pill-count">0</span></button></div></div></header>
+<nav class="nav"><div class="wrap nav-inner"><button class="nav-link" onclick="sectors(true)">☰ &nbsp; Tous les secteurs</button><button class="nav-link" onclick="browse()">Toutes les offres</button><button class="nav-link" onclick="browse(0,'Produit')">Produits</button><button class="nav-link" onclick="browse(0,'Service')">Services</button><button class="nav-link" onclick="browse(0,'','shopsSection')">Vitrines</button><button class="nav-link" onclick="desk(false,'inbox')">Messages</button><button class="nav-link" onclick="ads()">Publicité</button><button class="nav-link" onclick="desk(false)">Espace client</button></div></nav>
 <main class="wrap"><div id="homeScreen" class="screen active">
 <div class="hero-grid"><div class="hero"><div id="slides"></div><div class="dots" id="slideDots"></div></div><aside class="partner" aria-label="Partenaire de paiement Sank Money">
   <div class="partner-art" aria-hidden="true"></div>
@@ -240,15 +240,15 @@ body{padding-bottom:calc(65px + env(safe-area-inset-bottom))}.wrap{width:calc(10
 </aside></div>
 <aside class="ad rented" id="ad" hidden aria-label="Bannière publicitaire"></aside>
 <section class="section" id="categoriesSection"><div class="section-head"><div><h2 id="catTitle">Secteurs d’activité</h2><p>50 boutiques de démonstration · 25 secteurs</p></div><label class="zone">Ma province<select id="homeProvince"></select></label><button class="text-link" id="toggle" onclick="sectors(!expanded)">Les 25 secteurs →</button></div><div id="categoryGrid" class="categories"></div></section>
-<section class="section" id="productsSection"><div class="section-head"><div><h2 id="heading">Produits et services</h2><p id="summary"></p></div><button class="text-link" onclick="publish()">＋ Ajouter une offre</button></div>
+<section class="section" id="productsSection"><div class="section-head"><div><h2 id="heading">Produits et services</h2><p id="summary"></p></div></div>
 <button class="dw-btn fw-filter" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.nextElementSibling.classList.toggle('show'))">Filtres et tri ▾</button><div class="filter-strip"><select id="catFilter" aria-label="Secteur"></select><select id="typeFilter" aria-label="Type"><option value="">Produits et services</option><option value="Produit">Produits</option><option value="Service">Services</option></select><select id="provinceFilter" aria-label="Province"></select><select id="cityFilter" aria-label="Commune"></select>
 <select id="sortFilter" aria-label="Trier"><option value="">Sélection</option><option value="asc">Prix croissant</option><option value="desc">Prix décroissant</option><option value="name">Nom A–Z</option></select><button class="text-link" onclick="resetAll()">Réinitialiser</button><span class="count" id="productCount" aria-live="polite"></span></div>
 <div id="farmFilters" hidden></div><div class="product-grid" id="productGrid"></div><center><button class="btn outline" style="margin-top:16px" id="more" onclick="limit+=12;renderProducts()">Voir plus d’offres ↓</button></center></section>
-<section class="section" id="shopsSection"><div class="section-head"><h2>Boutiques de nos communes</h2><button class="text-link" onclick="publish()">Créer ma vitrine</button></div><div class="shops" id="shopsGrid"></div></section></div>
+<section class="section" id="shopsSection"><div class="section-head"><h2>Boutiques de nos communes</h2></div><div class="shops" id="shopsGrid"></div></section></div>
 
 <div class="screen" id="storeScreen"><div class="breadcrumb"><button onclick="goHome(false);scrollToId('productsSection')">Accueil</button> / Vitrines / <span id="crumbStore"></span></div><div class="storebar"><div id="storeHero" class="store-hero"></div><div class="store-header"><div id="storeLogo" class="store-logo"></div><div style="flex:1"><h1 id="storeName" style="margin:0 0 3px;font-size:26px"></h1><div id="storeDesc" class="store-desc"></div><div class="store-pills" id="storeMeta" style="margin-top:10px"></div></div><button class="btn" onclick="openCart()"><svg><use href="#cart"/></svg> Ma sélection <span id="storeCartCount">(0)</span></button></div></div><div class="section-head"><div><h2>Produits et services</h2><p>Sélectionnez les offres qui vous intéressent</p></div><button class="btn outline" onclick="contactFromStore()">Discuter gratuitement</button><span class="pill" id="storeNumber"></span></div><div id="publicActions"></div><div class="store-catalog"><aside class="sidebar"><h3>Dans cette vitrine</h3><button onclick="renderStoreProducts()">Toutes les offres</button><button onclick="openCart()">Ma sélection</button><button onclick="contactFromStore()">Discuter avec l’acteur</button><button onclick="goHome(false);scrollToId('productsSection')">Retour au marché</button></aside><div class="product-grid" id="storeProductGrid"></div></div><div id="publicReviews"></div></div><div id="dashboard" class="screen"></div></main><nav id="dock" aria-label="Navigation mobile"></nav>
 
-<footer class="footer" id="contacts"><div class="wrap footergrid"><div><b>Foire WEMOB est un produit de WEMOB SERVICES SARL.</b><p>Facilitateur d’accès aux biens et services essentiels.</p><small>Démonstration · Boutiques, implantations, achats et avis fictifs. Aucun débit réel.</small></div><div><h4>Contacter WEMOB</h4><a href="tel:+22625509976">Téléphone · +226 25 50 99 76</a><a href="https://wa.me/22660410451" target="_blank" rel="noopener">WhatsApp · +226 60 41 04 51 ↗</a><a href="https://wa.me/22664585216" target="_blank" rel="noopener">WhatsApp · +226 64 58 52 16 ↗</a><a href="mailto:wemobservices@gmail.com">wemobservices@gmail.com</a></div><div><h4>Participer</h4><a href="#" onclick="publish();return false">Publier une offre</a><a href="#" onclick="ads();return false">Espace annonceur</a><a href="https://sankmoney.com/" target="_blank" rel="noopener">Partenaire · Sank Money ↗</a></div></div></footer>
+<footer class="footer" id="contacts"><div class="wrap footergrid"><div><b>Foire WEMOB est un produit de WEMOB SERVICES SARL.</b><p>Facilitateur d’accès aux biens et services essentiels.</p><small>Démonstration · Boutiques, implantations, achats et avis fictifs. Aucun débit réel.</small></div><div><h4>Contacter WEMOB</h4><a href="tel:+22625509976">Téléphone · +226 25 50 99 76</a><a href="https://wa.me/22660410451" target="_blank" rel="noopener">WhatsApp · +226 60 41 04 51 ↗</a><a href="https://wa.me/22664585216" target="_blank" rel="noopener">WhatsApp · +226 64 58 52 16 ↗</a><a href="mailto:wemobservices@gmail.com">wemobservices@gmail.com</a></div><div><h4>Participer</h4><a href="#shopsSection" onclick="browse(0,'','shopsSection');return false">Découvrir les boutiques</a><a href="#" onclick="ads();return false">Espace annonceur</a><a href="https://sankmoney.com/" target="_blank" rel="noopener">Partenaire · Sank Money ↗</a></div></div></footer>
 
 <div id="backdrop" class="drawerback" onclick="closeCart()"></div><aside class="drawer" id="cartDrawer" aria-label="Ma sélection"><div class="drawer-head"><div><h2>Ma sélection</h2><small id="cartShopName" style="color:var(--mute)">Sélection par boutique</small></div><button class="close" onclick="closeCart()" aria-label="Fermer"><svg><use href="#close"/></svg></button></div><div class="drawer-body" id="cartBody"></div><div class="drawer-foot" id="cartFoot"></div></aside>
 <div class="overlay" id="modalOverlay" onclick="if(event.target===this)closeModal()"><div class="modal" id="modalBox" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"><div class="modal-head"><h2 id="modalTitle"></h2><button class="close" onclick="closeModal()" aria-label="Fermer"><svg><use href="#close"/></svg></button></div><div id="modalBody"></div></div></div>
@@ -275,7 +275,7 @@ function closeModal(){
 function renderSlides(){const slides=[
 {e:'LE MARCHÉ DU BURKINA FASO',h:'Les talents de<br><em>nos communes</em>',p:'Trouvez près de chez vous un producteur, un artisan ou un prestataire.',btn:'Explorer les secteurs',action:'sectors(true)',bg:showcaseImages.heroes[0]},
 {e:'VITRINES LOCALES',h:'Un projet ?<br><em>Trouvez un pro.</em>',p:'Du forage à la création de sites web, trouvez une prestation dans votre commune.',btn:'Voir les services',action:"browse(0,'Service')",bg:showcaseImages.heroes[1]},
-{e:'VOTRE VITRINE',h:'Faites découvrir<br><em>votre métier.</em>',p:'Présentez un produit ou un service, son prix et votre ville.',btn:'Publier une offre',action:'publish()',bg:showcaseImages.heroes[2]}];byId('slides').innerHTML=slides.map((s,i)=>`<div class="hero-slide ${slideIndex===i?'active':''}" style="background-image:var(--hero${i})"><div class="hero-content"><div class="eyebrow">${s.e}</div><h1>${s.h}</h1><p>${s.p}</p><button class="btn light" onclick="${s.action}">${s.btn} →</button></div></div>`).join(''); 
+{e:'BOUTIQUES LOCALES',h:'Les boutiques<br><em>près de vous</em>',p:'Découvrez les produits et les services proposés dans nos communes.',btn:'Voir les boutiques',action:"browse(0,'','shopsSection')",bg:showcaseImages.heroes[2]}];byId('slides').innerHTML=slides.map((s,i)=>`<div class="hero-slide ${slideIndex===i?'active':''}" style="background-image:var(--hero${i})"><div class="hero-content"><div class="eyebrow">${s.e}</div><h1>${s.h}</h1><p>${s.p}</p><button class="btn light" onclick="${s.action}">${s.btn} →</button></div></div>`).join(''); 
  const container=byId('slides'),controls=byId('slideDots'),hero=container.parentElement
  function mode(){document.documentElement.dataset.mode=phone.matches?'mobile':'pc';slides.forEach((s,i)=>hero.style.setProperty('--hero'+i,'url('+s.bg.replace('.webp',phone.matches?'-m.webp':'.webp')+')'))}
  mode();phone.addEventListener?.('change',mode)
@@ -386,13 +386,6 @@ const examples=[
 ['Atelier Robotique','Gaongo','Prototypage électronique',null,'Conception et assemblage d’un premier prototype à partir de votre cahier des charges.'],
 ['Escales Kasséna','Tiébélé','Visite guidée de Tiébélé',5000,'Balade culturelle accompagnée pour découvrir les maisons peintes et l’architecture kasséna.']
 ]
-function addOffer(row,id,custom=false){
- const [name,city,title,price,desc,kind,sector,image,avatar,province=custom?provinceFor(city):"",village="",familyName=""]=row
- let s=(custom&&row[12]&&shop(+row[12]))||custom&&shops.find(x=>x.custom&&x.name===name&&x.city===city&&x.province===province&&x.village===village&&x.sector===sector)
- if(!s){s={id,name,city,province,village,sector,custom,category:sectorsList[sector],desc:sectorsList[sector]};shops.push(s)}
- if(custom&&validPhoto(avatar))s.avatar=avatar
- products.unshift({id,shop:s.id,family:familyName,sector,category:s.category,kind,name:title,desc,price,image,custom})
-}
 // Rattachements territoriaux de référence : annexe du décret 2025-1012, Burkina Faso.
 // https://gouvernement.gov.bf/actualites/decret-n2025-1012-pf-prim-matm-mef-portant-reorganisation-du-territoire-national-en-circonscriptions-administratives/
 const communes={"Mouhoun":["Bondokuy","Dédougou","Douroula","Kona","Ouarkoye","Safané","Tchériba"],"Balé":["Bagassi","Bana","Boromo","Fara","Pa","Pompoï","Poura","Oury","Siby","Yaho"],"Banwa":["Balavé","Kouka","Sami","Sanaba","Solenzo","Tansila"],"Bougouriba":["Gbondjigui","Diébougou","Dolo","Nioronioro","Tiankoura"],"Ioba":["Dano","Dissihn","Guéguéré","Koper","Niégo","Oronkua","Ouéssa","Zambo"],"Noumbiel":["Batié","Boussoukoula","Kpéré","Legmoin","Midebdo"],"Poni":["Bouroum-Bouroum","Bousséra","Djigouè","Gaoua","Gbomblora","Kampti","Loropéni","Malba","Nako","Périgban"],"Gourma":["Diabo","Diapangou","Fada N’Gourma","Matiacoali","Tibga","Yamba"],"Kompienga":["Kompienga","Pama","Madjoari"],"Houet":["Bama","Bobo-Dioulasso","Dandé","Karangasso-Sambla","Karangasso-Viguè","Koundougou","Faramana","Fô","Léna","Padéma","Péni","Satiri","Toussiana"],"Kénédougou":["Banzon","Djigouèra","Kangala","Kayan","Koloko","Kourouma","Kourinion","Morolaba","N’Dorola","Orodara","Samôgôyiri","Samorogouan","Sindo"],"Tuy":["Békuy","Béréba","Boni","Founzan","Houndé","Koti","Koumbia"],"Bam":["Bourzanga","Guibaré","Kongoussi","Nasséré","Tikaré","Sabcé","Rollo","Rouko","Zimtenga"],"Namentenga":["Boala","Boulsa","Bouroum","Dargo","Tougouri","Nagbingou","Yalgo","Zéguédéguin"],"Sandbondtenga":["Barsalogho","Boussouma","Dablo","Kaya","Korsimoro","Mané","Namissiguima","Pensa","Pibaoré","Pissila","Ziga"],"Oudalan":["Déou","Gorom-Gorom","Markoye","Oursi","Tinakoff"],"Séno":["Bani","Dori","Falangountou","Gorgadji","Sampelga","Seytenga"],"Yagha":["Boundoré","Mansila","Sebba","Solhan","Tankougounadié","Titabé"],"Boulgou":["Bagré","Bané","Béguédo","Bittou","Bissiga","Boussouma","Garango","Komtoèga","Niaogho","Tenkodogo","Zabré","Zoaga","Zonsé"],"Koulpelogo":["Comin-Yanga","Dourtenga","Lalgaye","Ouargaye","Sangha","Soudougui","Yargatenga","Yondé"],"Kourittenga":["Andemtenga","Baskouré","Dialgaye","Gounghin","Kando","Koupèla","Pouytenga","Tansobentenga","Yargo"],"Boulkiemdé":["Bingo","Imasgo","Kindi","Kokologo","Koudougou","Nanoro","Nandiala","Pella","Poa","Ramongo","Sabou","Siglé","Soaw","Sourgou","Thyou"],"Sanguié":["Dassa","Didyr","Godyr","Kordié","Kyon","Pouni","Réo","Ténado","Zamo","Zawara"],"Sissili":["Biéha","Boura","Léo","Nébiélianayou","Niambouri","Silly","Tô"],"Ziro":["Bakata","Bougnounou","Dalô","Gaô","Kassou","Sapouy"],"Bazèga":["Doulougou","Gaongo","Ipelcé","Kayao","Kombissiri","Saponé","Toécé"],"Nahouri":["Guiaro","Pô","Tiébélé","Zecco","Ziou"],"Zoundwéogo":["Béré","Bindé","Gogo","Gomboussougou","Guiba","Manga","Nobéré"],"Comoé":["Banfora","Bérégadougou","Mangodara","Moussodougou","Niangoloko","Ouô","Sidéradougou","Soubakaniédougou","Tiéfora"],"Léraba":["Dakôrô","Douna","Kankalaba","Loumana","Niankôrôdougou","Ouéléni","Sindou","Wolonkoto"],"Dyamongou":["Botou","Kantchari"],"Bassitenga":["Absouya","Dapélogo","Loumbila","Nagréongo","Ourgou-Manega","Ziniaré","Zitenga"],"Ganzourgou":["Boudry","Kogho","Méguet","Mogtédo","Salogo","Zam","Zorgho","Zoungou"],"Kourwéogo":["Boussé","Laye","Niou","Sourgoubila","Toéghin"],"Gnagna":["Bilanga","Bogandé","Coalla","Liptougou","Mani","Pièla","Thion"],"Komondjari":["Bartiébougou","Gayéri","Foutouri"],"Djelgodji":["Baraboulé","Diguel","Djibo","Kelbo","Nassoumbou","Pobé-Mengao","Tongomayel"],"Karo-Peli":["Arbinda","Koutougou"],"Koosin":["Barani","Bomborokuy","Bourasso","Djibasso","Dokuy","Doumbala","Kombori","Madouba","Nouna","Sono"],"Nayala":["Gassan","Gossina","Kougny","Toma","Yaba","Yé"],"Sourou":["Di","Gomboro","Kassoum","Kiembara","Lanfièra","Lankoué","Toéni","Tougan"],"Gobnangou":["Diapaga","Logobou","Namounou","Partiaga","Tambaga","Tansarga"],"Lorum":["Banh","Ouindigui","Titao","Sollé"],"Passoré":["Arbollé","Bagaré","Bokin","Gomponsom","Kirsi","La-Toden","Pilimpikou","Samba","Yako"],"Yatenga":["Barga","Kalsaka","Kaïn","Kossouka","Koumbri","Namissiguima","Ouahigouya","Oula","Rambo","Séguénéga","Tangaye","Thiou","Zogoré"],"Zondoma":["Bassi","Boussou","Gourcy","Léba","Tougo"]}
@@ -494,23 +487,6 @@ function showFamilies(){
  if(active!==7){family='';a.innerHTML='';return}
  a.innerHTML=['',...families].map(x=>`<button aria-pressed="${x===family}" onclick="pickFamily('${x}')">${x||'Toutes les activités'}</button>`).join('')
 }
-function prepareLocation(form){
- const f=form.elements
- f.province.innerHTML='<option value="">Choisir une province</option>'+optionList(provinces)
- const update=()=>{
- const choices=communes[f.province.value]||[]
- f.city.innerHTML='<option value="">Choisir une commune</option>'+optionList(choices)
- f.city.disabled=!choices.length
- }
- f.province.onchange=update
- f.province.value=$('provinceFilter').value||provinceFor($('cityFilter').value)
- update()
- if($('cityFilter').value)f.city.value=$('cityFilter').value
- f.sector.onchange=()=>{f.family.parentElement.hidden=f.sector.value!=='7';f.family.required=f.sector.value==='7'}
- f.sector.onchange();if(family)f.family.value=family
-}
-
-saved.offers.forEach((r,i)=>addOffer(r,1000+i,true))
 const sectorOptions=()=>sectorsList.slice(1).map((s,i)=>`<option value="${i+1}">${code(i+1)} · ${s}</option>`).join('')
 $('catFilter').innerHTML='<option value="0">Tous les secteurs</option>'+sectorOptions()
 
@@ -621,7 +597,8 @@ function inbox(){
  const threads=Object.entries(conversations).filter(([id,c])=>shop(+id)&&(c.messages.length||c.paid)).sort((a,b)=>b[1].at-a[1].at)
  setModal('Mes messages',`<p class="subtle">Messagerie locale de démonstration. Ouvrez une offre pour démarrer une discussion.</p>${threads.map(([id,c])=>`<button class="dialog-preview" onclick="chat(${+id})">${shopThumb(shop(+id))}<span><b>${esc(shop(+id).name)}</b><small>${esc(c.messages.at(-1)?.text||'Contact débloqué')}</small></span>↗</button>`).join('')||'<div class="notice">Aucune discussion pour le moment.</div>'}<button class="btn outline full" onclick="closeModal();scrollToId('productsSection')">Voir les offres</button>`)
 }
-function chat(sid,pid,role='client'){
+function chat(sid,pid){
+ const role='client'
  if(!requireSession(()=>chat(sid,pid,role),sid,pid))return
  closeCart()
  const s=shop(sid),c=chatFor(sid)
@@ -631,7 +608,6 @@ function chat(sid,pid,role='client'){
  const contact=c.paid?`<div class="notice unlocked"><b>Contact débloqué · Simulation</b><br>Coordonnées fictives · Téléphone et WhatsApp<br>+226 00 00 ${String(sid).padStart(4,'0').slice(-4,-2)} ${String(sid).padStart(2,'0').slice(-2)}<br>vitrine-${sid}@wemob.example<br>${esc(s.name).slice(0,40)} · ${address(s)}</div>`:
  `<div class="gate"><span>Coordonnées masquées</span>${buyer?`<button class="text-link" id="unlock" onclick="contactFlow(${sid},${p.id})">Voir le contact · ${fmt(contactFee)} →</button>`:'<small>Le client règle la mise en relation à WEMOB SERVICES.</small>'}</div>`
  setModal('Discussion',`<div class="talk"><div class="dialog-preview">${shopThumb(s)}<span><b>${esc(s.name)}</b><small>${address(s)}</small></span><button class="text-link" onclick="inbox()">Messages</button></div>
- <div class="chat-role"><small>Démo locale · Jouez les deux rôles</small><div><button aria-pressed="${buyer}" onclick="chat(${sid},${p.id})">Client</button><button aria-pressed="${!buyer}" onclick="chat(${sid},${p.id},'seller')">Commerçant</button></div></div>
  ${contact}
  <div class="thread" id="thread" role="log">${c.messages.length?c.messages.map((m,i)=>`${i===0||c.messages[i-1].pid!==m.pid?`<div class="context">${esc(get(m.pid)?.name||'Offre')}</div>`:''}<div class="bubble ${m.role===role?'mine':''}"><small>${m.role==='client'?'Client':'Commerçant'} · ${new Date(m.at).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}</small>${esc(m.text)}</div>`).join(''):'<p class="subtle">Discutez gratuitement du prix, de la disponibilité ou du lieu de retrait. Aucun message ne quitte ce navigateur.</p>'}</div>
  <div class="context">Offre · ${esc(p.name)}</div>
@@ -673,49 +649,13 @@ function receipt(title,label,total){setModal(title,`<div class="sank-name"><span
 function openAuth(){
  const status=demoActive?'Session de démonstration ouverte sur cet appareil.':'Parcourez les boutiques sans compte. Connectez-vous pour discuter avec un commerçant.'
  setModal('Mon espace',`<p class="subtle">${status}</p>
- <button class="btn full" onclick="desk(true)">Tableau de bord commerçant</button>
  <button class="btn full outline" onclick="desk(false)">Tableau de bord client</button>
  ${demoActive?'<button class="btn full talk-open" onclick="inbox()">Mes messages</button>':'<button class="btn full talk-open" id="accountLogin">Se connecter ou créer un compte</button>'}
  <button class="btn outline full" onclick="showFavorites()">Mes favoris · ${favorites.size}</button>
- <button class="btn outline full" onclick="publish()">Publier un produit ou un service</button>
  <button class="btn outline full" onclick="ads()">Espace annonceur · ${saved.campaigns.length}</button>
  ${demoActive?'<button class="btn outline full" onclick="signOutDemo()">Se déconnecter</button>':''}
- <h3>Mes offres · ${saved.offers.length}</h3>${saved.offers.map((r,i)=>`<button class="btn outline full" onclick="openProduct(${1000+i})">${esc(r[2])} ↗</button>`).join('')}`)
+ `)
  if($('accountLogin'))$('accountLogin').onclick=()=>requireSession(openAuth,null,null,'account')
-}
-function publish(target=0){
- setModal('Publier une offre',`<form id="offer"><p class="subtle">Essai sur cet appareil uniquement. Utilisez des données fictives. Réutilisez le même nom, la même commune et le même secteur pour enrichir votre vitrine.</p>
- <div class="pair"><label>Nom de la vitrine<input class="field" name="actor" required maxlength="55" placeholder="Atelier de Sira"></label><label>Village ou secteur (facultatif)<input class="field" maxlength="45" name="village" placeholder="Nom du village ou numéro du secteur"></label></div>
- <div class="pair"><label>Province<select name="province" class="field" required></select></label><label>Commune<select name="city" class="field" required></select></label></div>
- <label>Secteur d’activité<select class="field" name="sector" required><option value="">Choisir parmi les 25 secteurs</option>${sectorOptions()}</select></label>
- <label hidden>Activité agricole<select name="family" class="field"><option value="">Choisir une activité</option>${optionList(families)}</select></label>
- <div class="pair"><label>Type d’offre<select class="field" name="kind"><option>Produit</option><option>Service</option></select></label><label>Prix en FCFA<input class="field" name="price" type="number" min="0" max="9999999999" placeholder="Laisser vide pour un devis"></label></div>
- <label>Titre de l’offre<input required class="field" maxlength="80" name="title" placeholder="Confection de pagnes sur mesure"></label>
- <label>Description<textarea class="field" required rows="3" maxlength="550" name="desc" placeholder="Que proposez-vous ? Précisez les délais, les quantités ou la zone desservie."></textarea></label>
- <div class="pair"><label>Photo de l’offre<input type="file" name="pic" accept="image/png,image/jpeg,image/webp" class="field"></label><label>Logo ou photo de la vitrine<input type="file" name="avatar" accept="image/png,image/jpeg,image/webp" class="field"></label></div><p class="subtle">Images facultatives · 1 Mo maximum par fichier. Laissez le logo vide pour conserver celui de votre vitrine.</p>
- <button class="btn full">Publier dans la démo</button></form>`,'wide')
- const f=$('offer')
- if(active)f.elements.sector.value=active;prepareLocation(f)
- if(target){const s=shop(target),el=f.elements;el.actor.value=s.name;el.province.value=s.province;el.province.onchange();el.city.value=s.city;el.sector.value=s.sector;el.sector.onchange();el.village.value=s.village||''
- for(const key of ['actor','city','village','province','sector','avatar'])el[key].parentElement.hidden=true
- f.querySelector('p').textContent='Nouvelle offre · '+s.name+' · '+s.city}
- f.onsubmit=async e=>{
- e.preventDefault();const d=new FormData(f),val=k=>String(d.get(k)).trim(),file=d.get('pic')
- if(['actor','city','title','desc'].some(k=>!val(k)))return toast('Renseignez les champs obligatoires.')
- async function readPhoto(file){
- if(!file.size)return ''
- if(file.size>1048576||!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error()
- const src=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})
- const pic=new Image();pic.src=src;await pic.decode();return src
- }
- if(['actor','village','title','desc'].some(k=>containsContact(val(k))))return toast('Retirez les coordonnées de la fiche publique.')
- let img,avatar
- try{[img,avatar]=await Promise.all([readPhoto(file),readPhoto(d.get('avatar'))])}
- catch{return toast('Choisissez des images JPG, PNG ou WebP valides de 1 Mo maximum.')}
- const row=[val('actor'),val('city'),val('title'),val('price')===''?null:+val('price'),val('desc'),val('kind'),+val('sector'),img,avatar,val('province'),val('village'),val('sector')==='7'?val('family'):'']
- row.push(target);saved.offers.push(row);if(!save()){saved.offers.pop();return toast('Stockage indisponible. Essayez une photo plus légère.')}
- addOffer(row,999+saved.offers.length,true);if(target){closeModal();refreshMarket();toast("Offre ajoutée");return}setZone(row[9],row[1]);$('sortFilter').value='';closeModal();browse(row[6]);toast('Offre publiée dans ce navigateur.')
- }
 }
 const formats={banner:['Bannière d’accueil',2500],popup:['Pop-up de bienvenue',1500]}
 const today=()=>new Date().toISOString().slice(0,10)
@@ -842,13 +782,16 @@ function chartsIcon(id){
  const paths={start:'M3 10l9-7 9 7v11h-6v-7H9v7H3z',stats:'M4 21V11h3v10zm7 0V3h3v18zm7 0v-6h3v6z',fav:'M12 21S2 15 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 7-10 13-10 13Z',rating:'M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z',inbox:'M4 4h16a1 1 0 0 1 1 1v12H9l-6 4V5a1 1 0 0 1 1-1ZM7 9h10M7 13h6',list:'M4 7l8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4m-8 4v10M8 5l8 4',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',user:'M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM4 21a8 7 0 1 1 16 0Z',save:'M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5',store:'M3 10l2-6h14l2 6q-2 5-6 1-3 4-6 0-4 4-6-1zm2 3v8h14v-8m-9 8v-5h4v5'}
  return `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[id]}"/></svg>`
 }
-let seller=true,view='grid',chosen=107,period=30,partner=0
+let seller=false,view='grid',chosen=107,period=30,partner=0
 const dashOn=()=>$('dashboard').classList.contains('active')
 function leaveDesk(){
  $('dashboard').classList.remove('active')
+ $('dashboard').replaceChildren()
+ seller=false;view='grid'
  document.body.classList.remove('atDesk')
 }
-function desk(role=true,page='grid',sid=chosen){
+function desk(role=false,page='grid',sid=chosen){
+ if(role!==false||!['grid','list','inbox','stats','rating','fav'].includes(page))return
  if(!requireSession(()=>desk(role,page,sid),null,null,'desk'))return
  closeCart();closeModal();seedChats()
  currentShop=null;seller=role;chosen=shop(sid)?sid:107;view=page;partner=0
@@ -857,9 +800,6 @@ function desk(role=true,page='grid',sid=chosen){
  draw();window.scrollTo(0,0)
 }
 function goDesk(page){desk(seller,page);if(phone.matches)document.querySelector('.dw-menu').scrollIntoView({block:'start'})}
-function optionsShops(){
- return sectorsList.slice(1).map((t,i)=>`<optgroup label="${code(i+1)} · ${esc(t)}">${shops.filter(s=>s.sector===i+1).map(s=>`<option value="${s.id}" ${s.id===chosen?'selected':''}>${esc(s.name)} · ${esc(s.city)}</option>`).join('')}</optgroup>`).join('')
-}
 const dbBtn=(t,fn,cls='')=>`<button class="dw-btn ${cls}" onclick="${fn}">${t}</button>`
 const card=(t,content,action='')=>`<section class="dw-card"><div class="dw-top"><h3>${t}</h3>${action}</div>${content}</section>`
 const pageLink=(t,page)=>dbBtn(t,`goDesk('${page}')`,'plain')
@@ -897,9 +837,8 @@ function rowsOrders(list){
 }
 function orderInfo(ref){
  const o=orders.find(x=>x.ref===ref),p=get(o.pid),status=currentStatus(o)
- setModal('Commande '+ref,`<div class="dw-line">${lineImg(p)}<span>${esc(p.name)}<small>${esc(shop(o.sid).name)} · ${dDate(o.date)}</small></span></div><p>${o.qty} × ${fmt(o.total/o.qty)} · <b>${fmt(o.total)}</b></p><div class="notice">Sank Money · Paiement simulé<br>${delivery[status]}</div>${seller&&status<2?dbBtn(status?'Marquer comme terminée':'Marquer comme prête',`advance('${ref}')`,'solid'):''}${!seller?dbBtn('Écrire à la boutique',`chat(${o.sid},${p.id})`)+dbBtn('Donner mon avis',`rate(${o.sid},${o.pid})`):o.name===who?dbBtn('Écrire à Awa',`chat(${o.sid},${p.id},'seller')`):''}`)
+ setModal('Commande '+ref,`<div class="dw-line">${lineImg(p)}<span>${esc(p.name)}<small>${esc(shop(o.sid).name)} · ${dDate(o.date)}</small></span></div><p>${o.qty} × ${fmt(o.total/o.qty)} · <b>${fmt(o.total)}</b></p><div class="notice">Sank Money · Paiement simulé<br>${delivery[status]}</div>${!seller?dbBtn('Écrire à la boutique',`chat(${o.sid},${p.id})`)+dbBtn('Donner mon avis',`rate(${o.sid},${o.pid})`):o.name===who?dbBtn('Écrire à Awa',`chat(${o.sid},${p.id},'seller')`):''}`)
 }
-function advance(ref){let o=orders.find(x=>x.ref===ref);dstate.statuses[ref]=Math.min(2,currentStatus(o)+1);keep();closeModal();draw()}
 function report(d){
  const groups=[...new Set(d.list.map(o=>o.pid))].map(id=>{const sub=d.list.filter(o=>o.pid===id);return {p:get(id),qty:sum(sub,'qty'),total:sum(sub,'total')}}).sort((a,b)=>b.total-a.total)
  return card(seller?'Rapport de ventes':'Rapport d’achats',`<h2>${fmt(d.total)}</h2><p>${d.list.length} commandes · ${d.sold} unités · Panier moyen ${fmt(Math.round(d.total/(d.list.length||1)))}</p>${plot(d)}`,dbBtn(chartsIcon('save')+' CSV','downloadSales()','solid'))+card('Détail par offre',groups.map(r=>`<div class="dw-line">${lineImg(r.p)}<span>${esc(r.p.name)}<small>${esc(shop(r.p.shop).name)} · ${r.qty} unités</small></span><b>${fmt(r.total)}</b></div>`).join('')||emptyDW('Aucun mouvement.'))
@@ -942,13 +881,9 @@ function sendDesk(e){
  draw();$('dwText').focus()
 }
 function reviewRow(r,reply=false){
- return `<article class="dw-review"><div class="dw-line">${badge(r.name)}<span>${esc(r.name)}<small>${dDate(r.date)} · ${esc(get(r.pid).name)}</small></span><b class="gold">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</b></div><p>${esc(r.text)}</p>${dstate.answers[r.key]?`<blockquote><b>${esc(shop(r.sid).name)}</b> · ${esc(dstate.answers[r.key])}</blockquote>`:''}<div class="dw-actions">${dbBtn((dstate.likes[r.key]?'♥':'♡')+' Utile · '+(r.likes+Number(!!dstate.likes[r.key])),`likeReview('${r.key}',this)`,'plain')}${reply?dbBtn('Répondre',`answer('${r.key}')`,'plain'):''}</div></article>`
+ return `<article class="dw-review"><div class="dw-line">${badge(r.name)}<span>${esc(r.name)}<small>${dDate(r.date)} · ${esc(get(r.pid).name)}</small></span><b class="gold">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</b></div><p>${esc(r.text)}</p>${dstate.answers[r.key]?`<blockquote><b>${esc(shop(r.sid).name)}</b> · ${esc(dstate.answers[r.key])}</blockquote>`:''}<div class="dw-actions">${dbBtn((dstate.likes[r.key]?'♥':'♡')+' Utile · '+(r.likes+Number(!!dstate.likes[r.key])),`likeReview('${r.key}',this)`,'plain')}</div></article>`
 }
 function likeReview(key,b){dstate.likes[key]=!dstate.likes[key];keep();b.textContent=(dstate.likes[key]?'♥':'♡')+' Utile · '+(feedback.find(r=>r.key===key).likes+Number(dstate.likes[key]))}
-function answer(key){
- setModal('Répondre au commentaire',`<form id="dwReply"><label>Réponse de la boutique<textarea class="field" rows="3" maxlength="350" required>${esc(dstate.answers[key]||'')}</textarea></label><button class="btn">Publier la réponse</button></form>`)
- $('dwReply').onsubmit=e=>{e.preventDefault();const text=e.target.querySelector('textarea').value.trim();if(!text||containsContact(text))return toast('Rédigez une réponse sans coordonnées.');dstate.answers[key]=text;keep();closeModal();draw()}
-}
 function rate(sid,pid){
  if(!requireSession(()=>rate(sid,pid),sid,pid,'review'))return
  setModal('Donner mon avis',`<p>${esc(shop(sid).name)}</p><form id="ratingForm"><label>Offre<select class="field" name="pid">${listShop(sid).map(p=>`<option value="${p.id}" ${pid===p.id?'selected':''}>${esc(p.name)}</option>`).join('')}</select></label><label>Note<select class="field" name="stars">${[5,4,3,2,1].map(i=>`<option value="${i}">${'★'.repeat(i)} · ${i}/5</option>`).join('')}</select></label><label>Commentaire<textarea class="field" name="comment" rows="3" required maxlength="350"></textarea></label><button class="btn full">Publier mon avis</button></form>`)
@@ -963,28 +898,16 @@ function followShop(sid){
 function storeReviews(){
  const id=currentShop,rs=reviewList(id)
  $('publicReviews').innerHTML=card('Avis clients · '+rating(rs),rs.map(r=>reviewRow(r)).join('')||emptyDW('Soyez le premier à laisser un avis.'),dbBtn('Donner mon avis',`rate(${id})`,'solid'))
- $('publicActions').innerHTML=`<span>★ ${rating(rs)} · ${rs.length} avis</span>${dbBtn(dstate.follow.includes(id)?'♥ Boutique suivie':'♡ Suivre',`followShop(${id})`)}${dbBtn('Tableau de bord · Démo',`desk(true,'grid',${id})`,'plain')}`
+ $('publicActions').innerHTML=`<span>★ ${rating(rs)} · ${rs.length} avis</span>${dbBtn(dstate.follow.includes(id)?'♥ Boutique suivie':'♡ Suivre',`followShop(${id})`)}`
 }
 function refreshMarket(){renderProducts();if(currentShop){renderStoreProducts();storeReviews()}if(dashOn())draw()}
-function toggleLive(id){
- if(live(get(id))&&listShop(chosen).filter(live).length===1)return toast('Gardez au moins une offre visible dans la vitrine.')
- dstate.off[id]=!dstate.off[id];keep();refreshMarket()
-}
-function editPrice(id){
- const p=get(id);setModal('Modifier le prix',`<p>${esc(p.name)}</p><form id="priceFm"><label>Prix en FCFA<input type="number" min="1" max="99999999" class="field" value="${p.price??''}" placeholder="Vide pour un devis"></label><button class="btn full">Enregistrer</button></form>`)
- $('priceFm').onsubmit=e=>{e.preventDefault();const v=e.target.querySelector('input').value;dstate.prices[id]=p.price=v?+v:null;keep();closeModal();refreshMarket()}
-}
-function storePanel(d){
- return card('Mes offres · '+d.items.length,d.items.map(p=>`<div class="dw-stock"><button class="dw-line" onclick="openProduct(${p.id})">${lineImg(p)}<span>${esc(p.name)}<small>${fmt(p.price)} · ${live(p)?'Visible':'Masquée'}</small></span></button><div class="dw-sub">${viewCount(p,period)} vues · ${sum(d.list.filter(o=>o.pid===p.id),'qty')} vendues · ${loves(p)} favoris</div><div class="dw-actions">${dbBtn('Prix',`editPrice(${p.id})`)}${dbBtn(live(p)?'Masquer':'Afficher',`toggleLive(${p.id})`)}</div></div>`).join(''),dbBtn('＋ Ajouter',`publish(${chosen})`,'solid'))
-}
 function draw(){
- if(!dashOn()||!demoActive)return
+ if(!dashOn()||!demoActive||seller||view==='store')return
  const s=shop(chosen),d=dataScope()
- const links={grid:'Vue d’ensemble',list:seller?'Commandes':'Mes achats',[seller?'store':'fav']:seller?'Mes offres':'Favoris',inbox:'Messages',rating:seller?'Avis clients':'Mes avis',stats:seller?'Rapport de ventes':'Rapport d’achats'}
- const panes={grid:()=>renderSummary(d),list:()=>card(links.list+' · '+d.list.length,rowsOrders(d.list),pageLink('Rapport →','stats')),inbox:messages,store:()=>storePanel(d),stats:()=>report(d),rating:()=>card(links.rating+' · '+rating(d.reviews),d.reviews.map(r=>reviewRow(r,seller)).join('')||emptyDW('Vous pouvez donner votre avis depuis une vitrine.')),fav:()=>card('Boutiques suivies',dstate.follow.filter(shop).map(id=>`<button class="dw-line" onclick="openStore(${id})">${shopThumb(shop(id))}<span>${esc(shop(id).name)}<small>${address(shop(id))}</small></span>↗</button>`).join('')||emptyDW('Aucune boutique suivie.'))+card('Offres favorites',`<div class="product-grid">${products.filter(p=>favorites.has(p.id)).map(productCard).join('')||emptyDW('Touchez le cœur sur une offre pour la retrouver ici.')}</div>`)}
- $('dashboard').innerHTML=`<div class="dw-head"><button class="text-link" onclick="home()">← Marché</button><div class="dw-switch"><button aria-pressed="${seller}" onclick="desk(true)">Commerçant</button><button aria-pressed="${!seller}" onclick="desk(false)">Client</button></div>${dbBtn('Déconnexion','signOutDemo()','plain')}</div>
+ const links={grid:'Vue d’ensemble',list:seller?'Commandes':'Mes achats',fav:'Favoris',inbox:'Messages',rating:seller?'Avis clients':'Mes avis',stats:seller?'Rapport de ventes':'Rapport d’achats'}
+ const panes={grid:()=>renderSummary(d),list:()=>card(links.list+' · '+d.list.length,rowsOrders(d.list),pageLink('Rapport →','stats')),inbox:messages,stats:()=>report(d),rating:()=>card(links.rating+' · '+rating(d.reviews),d.reviews.map(r=>reviewRow(r,seller)).join('')||emptyDW('Vous pouvez donner votre avis depuis une vitrine.')),fav:()=>card('Boutiques suivies',dstate.follow.filter(shop).map(id=>`<button class="dw-line" onclick="openStore(${id})">${shopThumb(shop(id))}<span>${esc(shop(id).name)}<small>${address(shop(id))}</small></span>↗</button>`).join('')||emptyDW('Aucune boutique suivie.'))+card('Offres favorites',`<div class="product-grid">${products.filter(p=>favorites.has(p.id)).map(productCard).join('')||emptyDW('Touchez le cœur sur une offre pour la retrouver ici.')}</div>`)}
+ $('dashboard').innerHTML=`<div class="dw-head"><button class="text-link" onclick="home()">← Marché</button>${dbBtn('Déconnexion','signOutDemo()','plain')}</div>
  <div class="dw-body"><aside class="dw-rail"><div class="dw-id">${seller?shopThumb(s):badge(who)}<div><small>${seller?'Espace commerçant':'Espace client'}</small><b>${esc(seller?s.name:who)}</b>${seller?`<small>${esc(s.city)} · ${esc(s.province)}</small>`:''}</div></div>
- ${seller?`<select class="dw-sel" aria-label="Changer de boutique" onchange="desk(true,view,+this.value)">${optionsShops()}</select>`:''}
  <div class="dw-menu">${Object.entries(links).map(([k,v])=>`<button onclick="goDesk('${k}')" aria-pressed="${view===k}">${chartsIcon(k)}${v}</button>`).join('')}</div>
  ${seller?dbBtn('Voir ma vitrine ↗',`openStore(${s.id})`,'solid'):dbBtn('Explorer les offres','browse()','solid')}</aside>
  <div class="dw-main"><div class="dw-top"><h1>${links[view]}</h1>${['grid','stats','list','store'].includes(view)?`<select class="dw-sel" aria-label="Période" onchange="period=+this.value;draw()">${[7,30,90].map(n=>`<option value="${n}" ${n===period?'selected':''}>${n} jours</option>`).join('')}</select>`:''}</div><p class="dw-label">Démonstration · Données fictives sur cet appareil</p>${panes[view]()}</div></div>`
@@ -993,8 +916,8 @@ function draw(){
  if(a)a.parentElement.scrollLeft=a.offsetLeft-a.parentElement.offsetLeft-8
 }
 function appNav(){
- const keys=[['start','Accueil','home()'],['grid','Secteurs','sectors(true)'],['store','Vendre','desk(true)'],['inbox','Messages','desk(dashOn()?seller:false,"inbox")'],['user','Compte','openAuth()']]
- $('dock').innerHTML=keys.map(([id,t,fn])=>`<button onclick='${fn}'>${chartsIcon(id)}${t}</button>`).join('')
+ const keys=[['start','Accueil','home()'],['grid','Secteurs','sectors(true)'],['store','Boutiques',"browse(0,'','shopsSection')"],['inbox','Messages','desk(false,"inbox")'],['user','Compte','openAuth()']]
+ $('dock').innerHTML=keys.map(([id,t,fn])=>`<button onclick="${esc(fn)}">${chartsIcon(id)}${t}</button>`).join('')
 }
 
 const sessionKey='wemob.demo.session.v1'
@@ -1029,7 +952,7 @@ function requireSession(resume,sid,pid,action='chat'){
   chat:'Connectez-vous pour écrire au commerçant. La discussion est gratuite.',
   contact:'Connectez-vous pour accéder aux coordonnées de cette boutique.',
   inbox:'Connectez-vous pour retrouver vos échanges avec les commerçants.',
-  account:'Connectez-vous pour accéder à votre espace.',desk:'Explorez les tableaux de bord avec un profil fictif. Vous pourrez changer de boutique ou passer au profil client.',review:'Connectez-vous pour donner un avis.'
+  account:'Connectez-vous pour accéder à votre espace.',desk:'Connectez-vous pour retrouver vos achats, vos favoris et vos messages.',review:'Connectez-vous pour donner un avis.'
  }[action]
  const preview=seller?`<div class="dialog-preview auth-seller">${shopThumb(seller)}<span><b>${esc(seller.name)}</b><small>${offer?esc(offer.name):address(seller)}</small></span></div>`:''
  const fee=action==='contact'?`<p class="access-fee">Téléphone et WhatsApp · ${fmt(contactFee)} par boutique si le contact reste à débloquer. Le paiement est facultatif.</p>`:''
@@ -1058,22 +981,15 @@ function requireSession(resume,sid,pid,action='chat'){
 function registerDemo(done,back){
  setModal('Créer un compte',`<p class="subtle">Inscription simulée. Aucune donnée personnelle n’est demandée.</p>
  <form id="registerDemo">
-  <label for="demoRole">Votre profil</label>
-  <select class="field" id="demoRole"><option value="client">Client</option><option value="seller">Vendeur ou prestataire</option></select>
-  <div id="demoBusiness" hidden>
-   <label for="demoSector">Secteur d’activité</label><select class="field" id="demoSector">${sectorOptions()}</select>
-   <label for="demoStatus">Statut</label><select class="field" id="demoStatus"><option>Entreprise</option><option>Association</option><option>Coopérative</option><option>Particulier</option></select>
-   <label for="demoStore">Vitrine principale</label><input class="field" id="demoStore" readonly value="Vitrine de démonstration">
-  </div>
+  <strong>Profil client</strong>
   <p class="notice">Un seul profil fictif est disponible sur cet appareil. Aucun compte réel ne sera créé.</p>
   <button class="btn full access-main" type="submit">Terminer l’inscription (démo)</button>
   <button class="btn full outline" id="backToLogin" type="button">Retour à la connexion</button>
  </form>`,'auth-dialog')
  cancelAccess=back
- $('demoRole').onchange=()=>{$('demoBusiness').hidden=$('demoRole').value!=='seller'}
  $('backToLogin').onclick=back
  $('registerDemo').onsubmit=e=>{e.preventDefault();done()}
- $('demoRole').focus({preventScroll:true})
+ $('registerDemo').querySelector('button').focus({preventScroll:true})
 }
 syncAccount()
 $('modalBox').addEventListener('keydown',event=>{
@@ -1087,4 +1003,3 @@ $('modalBox').addEventListener('keydown',event=>{
 appNav();cities();renderSlides();renderProducts();updateCounts();displayAds()
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeCart();closeModal();$('promoPopup').classList.remove('open')}})
 </script></body></html>
-
