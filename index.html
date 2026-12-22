@@ -338,6 +338,56 @@ body[data-profile=ad] .dw-line span{min-width:0;overflow-wrap:anywhere}
 .pay-alert.fresh{background:#e1f6eb;box-shadow:inset 4px 0 #086043}
 .pay-alert small{color:#476359}
 @media(max-width:520px){.payment-bell{margin-left:0}.payment-bell span{display:none}}
+
+/* Diaporama des communes */
+#slides{touch-action:pan-y pinch-zoom}
+#slides .hero-slide{background-position:61% 19%;background-size:cover}
+#slides .hero-slide:before{background:linear-gradient(90deg,#0c1f17e8 0%,#142219ac 37%,#15201732 59%,transparent 76%)}
+#slides .hero-slide[data-scene="607"]{background-position:64% 10%}
+#slides .hero-slide[data-scene="102"]{background-position:71% 7%}
+#slides .hero-slide[data-scene="125"]{background-position:64% 48%}
+#slides .hero-slide[data-scene="606"]{background-position:55% 48%}
+#slides .hero-content{max-width:min(51%,385px)}
+#slides .hero-slide h1{font-size:clamp(31px,3.25vw,46px)}
+#slides .hero-slide .eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:750}
+#slides .hero-slide p{margin-top:13px;max-width:345px;text-wrap:pretty}
+#slides .hero-slide .btn{margin-top:10px}
+#slides .hero-slide[data-scene="607"] p{max-width:255px}
+#slideDots .dot{width:24px}
+img.rural-photo{object-fit:cover;object-position:86% center}
+img.rural-photo.detail-img{object-position:90% center}
+@media(min-width:761px) and (max-width:980px){
+ #slides .hero-slide{padding-inline:30px}
+ #slides .hero-slide h1{font-size:36px}
+}
+@media(max-width:760px){
+ #slides .hero-slide{background-position:60% 15%;padding:20px 16px 60px}
+ #slides .hero-content,#slides .hero-slide:first-child .hero-content{width:100%;max-width:none}
+ #slides .hero-slide:before{background:linear-gradient(90deg,#081b13ed 0%,#142117b5 40%,#14161042 67%,transparent 84%),linear-gradient(0deg,#10130961,transparent 43%)}
+ #slides .hero-slide[data-scene="607"]{background-position:74% 10%}
+ #slides .hero-slide[data-scene="607"]:before{background:linear-gradient(90deg,#0a211bef 0%,#142117ad 26%,#14161038 48%,transparent 75%),linear-gradient(0deg,#0f190c97,transparent 72%)}
+ #slides .hero-slide .eyebrow{font-size:10px;letter-spacing:1.05px}
+ #slides .hero-slide h1,#slides .hero-slide:first-child h1{font-size:clamp(23px,7.1vw,32px);line-height:1.02;margin:9px 0 7px;letter-spacing:-.85px}
+ #slides .hero-slide p,#slides .hero-slide[data-scene="607"] p{font-size:13px;line-height:1.37;max-width:min(60%,253px);margin:8px 0 12px}
+ #slides .hero-slide[data-scene="607"] p{max-width:min(47%,190px)}
+ #slides .hero-slide[data-scene="607"] h1{font-size:clamp(22px,6.35vw,31px)}
+ #slides .hero-slide[data-scene="102"]{background-position:79% 10%}
+ #slides .hero-slide[data-scene="204"]{background-position:66% 18%}
+ #slides .hero-slide .btn{margin:0;padding:10px 14px;min-height:40px}
+ #slideDots .dot{width:23px}
+ #slideDots button{min-height:36px}
+ .hero .dots{left:12px;bottom:9px}
+}
+@media(max-width:390px){
+ .categories:not(.cour-grid) .category:nth-child(2) b{font-size:clamp(9px,2.65vw,10px);letter-spacing:-.28px;hyphens:none}
+}
+@media(max-width:350px){
+ #slides .hero-slide{padding-inline:13px}
+ #slides .hero-slide p{font-size:12.5px}
+ #slides .hero-slide[data-scene="607"]{background-position:77% 10%}
+ #slides .hero-slide .eyebrow{font-size:9px}
+ #slides .hero-slide .btn{padding-inline:12px}
+}
 </style></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="store" viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5v3a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9zM5 15v5h14v-5M10 20v-6h4v6"/></symbol><symbol id="searchicon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></symbol><symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h2l3 13h12l3-9H5"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></symbol><symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-8 16-8 16 0"/></symbol><symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol><symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v7c0 6 8 10 8 10s8-4 8-10V5l-8-3zM8 12l3 3 5-6"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s8-7 8-13a8 8 0 1 0-16 0c0 6 8 13 8 13z"/><circle cx="12" cy="9" r="2"/></symbol></svg>
 
@@ -367,14 +417,14 @@ body[data-profile=ad] .dw-line span{min-width:0;overflow-wrap:anywhere}
 
 <div class="screen" id="storeScreen"><div class="breadcrumb"><button onclick="goHome(false);scrollToId('productsSection')">Accueil</button> / Vitrines / <span id="crumbStore"></span></div><div class="storebar"><div id="storeHero" class="store-hero"></div><div class="store-header"><div id="storeLogo" class="store-logo"></div><div style="flex:1"><h1 id="storeName" style="margin:0 0 3px;font-size:26px"></h1><div id="storeDesc" class="store-desc"></div><div class="store-pills" id="storeMeta" style="margin-top:10px"></div></div><button class="btn" onclick="openCart()"><svg><use href="#cart"/></svg> Ma sélection <span id="storeCartCount">(0)</span></button></div></div><div class="section-head"><div><h2>Produits et services</h2><p>Sélectionnez les offres qui vous intéressent</p></div><button class="btn outline" onclick="contactFromStore()">Discuter gratuitement</button><span class="pill" id="storeNumber"></span></div><div id="publicActions"></div><div class="store-catalog"><aside class="sidebar"><h3>Dans cette vitrine</h3><button onclick="renderStoreProducts()">Toutes les offres</button><button onclick="openCart()">Ma sélection</button><button onclick="contactFromStore()">Discuter avec l’acteur</button><button onclick="goHome(false);scrollToId('productsSection')">Retour au marché</button></aside><div class="product-grid" id="storeProductGrid"></div></div><div id="publicReviews"></div></div><div id="dashboard" class="screen"></div></main><nav id="dock" aria-label="Navigation mobile"></nav>
 
-<div id="homeFooter"><div class="footer"><div class="wrap footergrid"><div><h4>Foire WEMOB</h4><p>La place de marché des producteurs, artisans et prestataires de nos communes.</p><small>Démonstration · Boutiques, implantations, achats et avis fictifs. Aucun débit réel.</small></div><div id="contacts"><h4>Contacter WEMOB</h4><a href="tel:+22625509976">Téléphone · +226 25 50 99 76</a><a href="https://wa.me/22660410451" target="_blank" rel="noopener">WhatsApp · +226 60 41 04 51 ↗</a><a href="https://wa.me/22664585216" target="_blank" rel="noopener">WhatsApp · +226 64 58 52 16 ↗</a><a href="mailto:wemobservices@gmail.com">wemobservices@gmail.com</a></div><div><h4>Participer</h4><a href="#shopsSection" onclick="browse(0,'','shopsSection');return false">Découvrir les boutiques</a><a href="#" class="ad-link" onclick="showAdsEntry();return false">Espace annonceur</a><a href="https://sankmoney.com/" target="_blank" rel="noopener">Partenaire financier · Sank Money ↗</a></div></div></div>
+<div id="homeFooter"><div class="footer"><div class="wrap footergrid"><div><h4>Foire WEMOB</h4><p>La place de marché des producteurs, artisans et prestataires de nos communes.</p><small>Démonstration · Boutiques, implantations, achats et avis fictifs. Visuels du diaporama générés à titre illustratif. Aucun débit réel.</small></div><div id="contacts"><h4>Contacter WEMOB</h4><a href="tel:+22625509976">Téléphone · +226 25 50 99 76</a><a href="https://wa.me/22660410451" target="_blank" rel="noopener">WhatsApp · +226 60 41 04 51 ↗</a><a href="https://wa.me/22664585216" target="_blank" rel="noopener">WhatsApp · +226 64 58 52 16 ↗</a><a href="mailto:wemobservices@gmail.com">wemobservices@gmail.com</a></div><div><h4>Participer</h4><a href="#shopsSection" onclick="browse(0,'','shopsSection');return false">Découvrir les boutiques</a><a href="#" class="ad-link" onclick="showAdsEntry();return false">Espace annonceur</a><a href="https://sankmoney.com/" target="_blank" rel="noopener">Partenaire financier · Sank Money ↗</a></div></div></div>
 <footer class="site-signature"><div class="wrap">Foire WEMOB est un produit de WEMOB SERVICES SARL.</div></footer></div>
 
 <div id="backdrop" class="drawerback" onclick="closeCart()"></div><aside class="drawer" id="cartDrawer" aria-label="Ma sélection"><div class="drawer-head"><div><h2>Ma sélection</h2><small id="cartShopName" style="color:var(--mute)">Sélection par boutique</small></div><button class="close" onclick="closeCart()" aria-label="Fermer"><svg><use href="#close"/></svg></button></div><div class="drawer-body" id="cartBody"></div><div class="drawer-foot" id="cartFoot"></div></aside>
 <div class="overlay" id="modalOverlay" onclick="if(event.target===this)closeModal()"><div class="modal" id="modalBox" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"><div id="accessHead"><button class="access-logo" type="button" onclick="closeModal()" aria-label="Quitter Mon espace"><img src="assets/foire-wemob.webp" width="104" height="69" alt="Foire WEMOB"></button><div id="accessSwitch"></div></div><div class="modal-head"><h2 id="modalTitle"></h2><button class="close" onclick="closeModal()" aria-label="Fermer"><svg><use href="#close"/></svg></button></div><div id="modalBody"></div></div></div>
 <aside class="promo-popup" id="promoPopup"></aside><div id="toast" role="status" class="toast"></div><script>
 const phone=window.matchMedia('(max-width:760px), (pointer:coarse) and (max-width:1000px)')
-const showcaseImages={"heroes":["assets/communes.webp","assets/specialites.webp","assets/services.webp"]};
+const signInImage="assets/communes.webp"
 const sectorsList=["", "Commerce", "Femmes Entrepreneures", "Restauration", "Artisanat", "Moto, Tricycle et Permis", "Transport", "Agricole", "Élevage", "Industries Locales", "Forages", "Eau et Assainissement", "Énergie Solaire", "Environnement", "Habitat", "Logement Social", "Marchés et Infrastructures", "Santé", "Éducation", "Jeunesse", "Urgences et Solidarité", "Associations et Coopératives", "Diaspora", "Numérique", "Innovation et Startups", "Tourisme et Culture"];
 const shops=[]
 const products=[]
@@ -392,12 +442,31 @@ function closeModal(){
  byId('modalOverlay').classList.remove('open','access-page');document.body.style.overflow='';if(byId('modalBox').className==='modal auth-dialog'){byId('modalBody').replaceChildren();byId('accessSwitch').replaceChildren()}
  if(back)back()
 }
-function renderSlides(){const slides=[
-{e:'LE MARCHÉ DU BURKINA FASO',h:'Les talents de<br><em>nos communes</em>',p:'Trouvez près de chez vous un producteur, un artisan ou un prestataire.',btn:'Explorer les secteurs',action:'sectors(true)',bg:showcaseImages.heroes[0]},
-{e:'LES MÉTIERS DE NOS COMMUNES',h:'Du champ<br><em>à l’atelier</em>',p:'Un champ à labourer, un panier à tresser ou un mur à monter ?',btn:'Voir les offres',action:'resetAll()',bg:showcaseImages.heroes[1]},
-{e:'BOUTIQUES LOCALES',h:'Les boutiques<br><em>près de vous</em>',p:'Découvrez les produits et les services proposés dans nos communes.',btn:'Voir les boutiques',action:"browse(0,'','shopsSection')",bg:showcaseImages.heroes[2]}];byId('slides').innerHTML=slides.map((s,i)=>`<div class="hero-slide ${slideIndex===i?'active':''}" style="background-image:var(--hero${i})"><div class="hero-content"><div class="eyebrow">${s.e}</div><h1>${s.h}</h1><p>${s.p}</p><button class="btn light" onclick="${s.action}">${s.btn} →</button></div></div>`).join(''); 
- const container=byId('slides'),controls=byId('slideDots'),hero=container.parentElement
- function mode(){document.documentElement.dataset.mode=phone.matches?'mobile':'pc';slides.forEach((s,i)=>hero.style.setProperty('--hero'+i,'url('+s.bg.replace('.webp',phone.matches?'-m.webp':'.webp')+')'))}
+
+const photoSource=src=>phone.matches?src.replace('.webp','-m.webp'):src
+const ruralPhotos={
+ 204:'assets/foire-riz.webp',606:'assets/foire-coton.webp',607:'assets/foire-elevage.webp',102:'assets/foire-karite.webp',
+ 125:'assets/foire-tiebele.webp',608:'assets/foire-bronze.webp',104:'assets/foire-vannerie.webp',105:'assets/foire-recoltes.webp'
+}
+const localStories=[
+ {pid:204,e:'RIZICULTURE · BAGRÉ',h:'Les talents de<br><em>nos communes</em>',p:'Commandez le riz local de Bagré en sacs de 25 kg.',btn:'Voir le riz local',alt:'Un riziculteur examine les épis dans une rizière.'},
+ {pid:606,e:'TISSAGE · DIDYR',h:'Du coton au<br><em>Faso Dan Fani</em>',p:'Découvrez les pagnes tissés à la main, les paniers et les bronzes.',btn:'Voir l’artisanat',alt:'Coton brut et pagnes traditionnels tissés en bandes.',sector:4},
+ {pid:607,e:'ÉLEVAGE BOVIN',h:'Les zébus<br><em>de Guibaré</em>',p:'Rencontrez les éleveurs peuls de la commune.',btn:'Voir les bovins',alt:'Un éleveur peul veille sur un troupeau de zébus au pâturage.'},
+ {pid:102,e:'TRANSFORMATION · KOPER',h:'Le beurre<br><em>de karité</em>',p:'À Koper, les productrices préparent le beurre en pots de 250 g.',btn:'Voir le beurre de karité',alt:'Une productrice prépare du beurre de karité.'},
+ {pid:125,e:'TOURISME · NAHOURI',h:'Les maisons<br><em>de Tiébélé</em>',p:'Explorez les décors peints du pays kasséna avec un guide local.',btn:'Découvrir la visite',alt:'Évocation des décors géométriques peints sur les maisons kasséna.'}
+]
+function discoverStory(i){
+ const story=localStories[i],p=get(story.pid)
+ if(!story.sector&&p&&live(p))return openProduct(story.pid)
+ setZone('');browse(story.sector||p?.sector||0)
+}
+function renderSlides(){
+ const slides=localStories,container=byId('slides'),controls=byId('slideDots'),hero=container.parentElement
+ container.innerHTML=slides.map((s,i)=>`<div class="hero-slide ${slideIndex===i?'active':''}" data-scene="${s.pid}" role="group" aria-roledescription="diapositive" aria-label="${i+1} sur ${slides.length} · ${esc(s.alt)}" style="background-image:var(--hero${i})"><div class="hero-content"><div class="eyebrow">${s.e}</div><h1>${s.h}</h1><p>${s.p}</p><button class="btn light" onclick="discoverStory(${i})">${s.btn} →</button></div></div>`).join('')
+ function mode(){
+  document.documentElement.dataset.mode=phone.matches?'mobile':'pc'
+  slides.forEach((s,i)=>hero.style.setProperty('--hero'+i,'url('+photoSource(ruralPhotos[s.pid])+')'))
+ }
  mode();phone.addEventListener?.('change',mode)
  const delay=5000
  let timer,visible=true,paused=false
@@ -448,6 +517,17 @@ function renderSlides(){const slides=[
   })
   schedule()
  }
+ let startPoint=null
+ container.addEventListener('touchstart',e=>{
+  startPoint=e.touches.length===1?e.touches[0]:null
+ },{passive:true})
+ container.addEventListener('touchcancel',()=>{startPoint=null},{passive:true})
+ container.addEventListener('touchend',e=>{
+  if(!startPoint)return
+  const t=e.changedTouches[0],dx=t.clientX-startPoint.clientX,dy=t.clientY-startPoint.clientY
+  startPoint=null
+  if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.6)select(slideIndex+(dx<0?1:-1))
+ },{passive:true})
  controls.addEventListener('keydown',e=>{
   if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return
   e.preventDefault()
@@ -483,7 +563,7 @@ const examples=[
 ['Comptoir Faso','Baskouré','Sac en pagne et sandales',22500,'Ensemble assorti en tissu imprimé, avec sac doublé et sandales.'],
 ['Karité de Sira','Koper','Beurre de karité pur · 250 g',2500,'Pot de karité brut fabriqué en petite série, sans parfum ajouté.'],
 ['La Table de Fati','Béguédo','Poulet grillé, riz et alloco',3500,'Un plat préparé à la commande, à retirer sur place à midi.','Produit'],
-['Vannerie de Didyr','Didyr','Panier tressé à la main',7500,'Panier de marché en fibres naturelles, avec anses renforcées.'],
+['Artisans de Didyr','Didyr','Panier tressé à la main',7500,'Panier de marché en fibres naturelles, avec anses renforcées.'],
 ['Tricycles Faso','Bagassi','Location de tricycle à la journée',10000,'Pour acheminer vos récoltes du champ au lieu de collecte ou au marché de Bagassi. Indiquez la charge et le trajet.'],
 ['Relais Express','Mangodara','Transport de colis et de sacs au marché',2000,'Collecte dans les villages de la commune de Mangodara et livraison au marché. Précisez le volume et le jour de marché.'],
 ['Les greniers de Bagré','Bagré','Cagette de mangues · 5 kg',4000,'Mangues de saison triées au verger, disponibles à la récolte.'],
@@ -543,7 +623,7 @@ const farms=[
 ]
 const families=['Céréales','Maraîchage','Légumineuses','Oléagineux','Fruits','Travaux agricoles','Matériel et intrants']
 
-const locationsBF=[["Baskouré","Kokologo","Le Marché de Mariam","Sandales en cuir · la paire",6500,"Sac cabas en pagne",8500,"Pochettes en tissu · lot de 3",4500],["Koper","Gbondjigui","Les femmes de Gbondjigui","Karité familial · pot de 1 kg",7500,"Soumbala artisanal · 500 g",1800,"Savon au karité · 6 pains",3000],["Béguédo","Bama","Chez Adama","Repas de groupe · 10 couverts",25000,"Riz gras au poulet du jour",2000,"Service traiteur au village",null],["Didyr","Bouroum-Bouroum","Tressage du Poni","Corbeille de table",3500,"Grand panier à couvercle",9000,"Natte tressée en fibres locales",6500],["Bagassi","Béréba","Relais des tricycles","Transport en tricycle · par trajet",3500,"Location de moto · par jour",4000,"Livraison à la ferme",2500],["Mangodara","Banzon","Navettes des rizières","Place vers le marché communal",1200,"Acheminement de céréales",null,"Collecte de colis au village",1500],["Bagré","Di","Services des champs de Di","",0,"",0,"",0],["Korsimoro","Guibaré","Ferme de Guibaré","Coq de race locale",5500,"Œufs frais · plateau de 30",3000,"Pintade élevée en plein air",6000],["Bérégadougou","Loumana","Saveurs de la Léraba","Jus artisanal · carton de 12",9000,"Sirop de bissap · 1 litre",2500,"Nectar de tamarin · 6 bouteilles",4800],["Bani","Bourasso","Forages du terroir","Diagnostic de forage",35000,"Recherche de points d’eau",45000,"Essai de débit de forage",30000],["Tikaré","Gassan","Pompes de Gassan","Visite d’entretien de pompe",12000,"Installation de pompe manuelle",null,"Révision du point d’eau",15000],["Safané","Bondokuy","Lumière de Bondokuy","Entretien de panneaux solaires",9500,"Kit solaire familial",85000,"Installation de lampes solaires",18000],["Loumbila","Dapélogo","Bosquets de Dapélogo","Plants de moringa · 10 sachets",5000,"Plants fruitiers greffés",3000,"Plantation de haies vives",null],["Kindi","Zecco","Maçons du Nahouri","Réfection de mur · par m²",5000,"Briques en terre · lot de 100",22000,"Construction de grenier",null],["Mogtédo","Méguet","Habitat de Méguet","Visite de logement",5000,"Plan de logement évolutif",30000,"Montage de dossier d’habitat",10000],["Bokin","Arbollé","Marchés du Passoré","Montage d’étal en bois",18000,"Construction de hangar de marché",null,"Réparation de comptoir",12000],["Bousséra","Niégo","Hygiène et village","Animation sur le lavage des mains",12000,"Sensibilisation à l’eau potable",15000,"Atelier sur l’hygiène scolaire",10000],["Andemtenga","Mani","Classe de Mani","Initiation au tableur · 2 séances",5000,"Soutien scolaire · un mois",7500,"Alphabétisation · séance de groupe",10000],["Dablo","Boussou","Sport et jeunesse du Zondoma","Entraînement de football",1000,"Tournoi inter-villages",null,"Stage de vacances · 3 jours",7500],["Diabo","Fara","Entraide de Fara","Lot de secours pour association",16000,"Kit de solidarité familiale",12500,"Préparation de colis solidaires",3500],["Douna","Kankalaba","Union de Kankalaba","Collecte de récoltes · par sac",750,"Stockage coopératif · par sac",500,"Pesée collective de céréales",2500],["Niaogho","Boni","Pont du Tuy","Compte rendu de chantier",18000,"Suivi mensuel d’une exploitation",40000,"Visite de parcelle avec photos",15000],["Dandé","Boala","Boala Numérique","Catalogue numérique de produits",25000,"Saisie des ventes du groupement",2500,"Affiche numérique pour marché",7500],["Gaongo","Ipelcé","Atelier des capteurs","Montage de kit électronique",18000,"Capteur d’humidité agricole",25000,"Installation de sonde de sol",10000],["Tiébélé","Guiaro","Patrimoine du Nahouri","Atelier de peinture murale",7500,"Circuit culturel accompagné",6000,"Balade au village · en groupe",15000]]
+const locationsBF=[["Baskouré","Kokologo","Le Marché de Mariam","Sandales en cuir · la paire",6500,"Sac cabas en pagne",8500,"Pochettes en tissu · lot de 3",4500],["Koper","Gbondjigui","Les femmes de Gbondjigui","Karité familial · pot de 1 kg",7500,"Soumbala artisanal · 500 g",1800,"Savon au karité · 6 pains",3000],["Béguédo","Bama","Chez Adama","Repas de groupe · 10 couverts",25000,"Riz gras au poulet du jour",2000,"Service traiteur au village",null],["Didyr","Bouroum-Bouroum","Atelier du Poni","Corbeille de table",3500,"Grand panier à couvercle",9000,"Natte tressée en fibres locales",6500],["Bagassi","Béréba","Relais des tricycles","Transport en tricycle · par trajet",3500,"Location de moto · par jour",4000,"Livraison à la ferme",2500],["Mangodara","Banzon","Navettes des rizières","Place vers le marché communal",1200,"Acheminement de céréales",null,"Collecte de colis au village",1500],["Bagré","Di","Services des champs de Di","",0,"",0,"",0],["Korsimoro","Guibaré","Ferme de Guibaré","Coq de race locale",5500,"Œufs frais · plateau de 30",3000,"Pintade élevée en plein air",6000],["Bérégadougou","Loumana","Saveurs de la Léraba","Jus artisanal · carton de 12",9000,"Sirop de bissap · 1 litre",2500,"Nectar de tamarin · 6 bouteilles",4800],["Bani","Bourasso","Forages du terroir","Diagnostic de forage",35000,"Recherche de points d’eau",45000,"Essai de débit de forage",30000],["Tikaré","Gassan","Pompes de Gassan","Visite d’entretien de pompe",12000,"Installation de pompe manuelle",null,"Révision du point d’eau",15000],["Safané","Bondokuy","Lumière de Bondokuy","Entretien de panneaux solaires",9500,"Kit solaire familial",85000,"Installation de lampes solaires",18000],["Loumbila","Dapélogo","Bosquets de Dapélogo","Plants de moringa · 10 sachets",5000,"Plants fruitiers greffés",3000,"Plantation de haies vives",null],["Kindi","Zecco","Maçons du Nahouri","Réfection de mur · par m²",5000,"Briques en terre · lot de 100",22000,"Construction de grenier",null],["Mogtédo","Méguet","Habitat de Méguet","Visite de logement",5000,"Plan de logement évolutif",30000,"Montage de dossier d’habitat",10000],["Bokin","Arbollé","Marchés du Passoré","Montage d’étal en bois",18000,"Construction de hangar de marché",null,"Réparation de comptoir",12000],["Bousséra","Niégo","Hygiène et village","Animation sur le lavage des mains",12000,"Sensibilisation à l’eau potable",15000,"Atelier sur l’hygiène scolaire",10000],["Andemtenga","Mani","Classe de Mani","Initiation au tableur · 2 séances",5000,"Soutien scolaire · un mois",7500,"Alphabétisation · séance de groupe",10000],["Dablo","Boussou","Sport et jeunesse du Zondoma","Entraînement de football",1000,"Tournoi inter-villages",null,"Stage de vacances · 3 jours",7500],["Diabo","Fara","Entraide de Fara","Lot de secours pour association",16000,"Kit de solidarité familiale",12500,"Préparation de colis solidaires",3500],["Douna","Kankalaba","Union de Kankalaba","Collecte de récoltes · par sac",750,"Stockage coopératif · par sac",500,"Pesée collective de céréales",2500],["Niaogho","Boni","Pont du Tuy","Compte rendu de chantier",18000,"Suivi mensuel d’une exploitation",40000,"Visite de parcelle avec photos",15000],["Dandé","Boala","Boala Numérique","Catalogue numérique de produits",25000,"Saisie des ventes du groupement",2500,"Affiche numérique pour marché",7500],["Gaongo","Ipelcé","Atelier des capteurs","Montage de kit électronique",18000,"Capteur d’humidité agricole",25000,"Installation de sonde de sol",10000],["Tiébélé","Guiaro","Patrimoine du Nahouri","Atelier de peinture murale",7500,"Circuit culturel accompagné",6000,"Balade au village · en groupe",15000]]
 const mix=(s,n)=>{let v=Math.sin(s*151.3+n*37.97)*43987;return v-Math.floor(v)}
 const buyers=['Awa Sawadogo','Issa Kabré','Aminata Zongo','Salif Ouédraogo','Fanta Ilboudo','Adama Traoré','Mariam Kaboré','Idrissa Sanou','Fatou Diallo','Oumar Koné','Kadidia Bazié','Lassina Coulibaly']
 const profiles=locationsBF.flatMap(([town,second,actor,more,cost,other,amount,last,price],i)=>{
@@ -570,6 +650,11 @@ const profiles=locationsBF.flatMap(([town,second,actor,more,cost,other,amount,la
   add(601,1,'Téléviseur LED · 32 pouces',78000,'Produit',null,'Téléviseur basse consommation avec télécommande.',{art:'tv'})
   add(602,1,'Carreaux de sol · carton de 1,44 m²',8200,'Produit',null,'Carrelage pour intérieur, vendu par carton.',{art:'tile'})
  }
+ if(n===4){
+  add(606,0,'Pagne traditionnel en Faso Dan Fani',17500,'Produit',null,'Pagne en bandes de coton tissées à la main et assemblées à Didyr. Demandez les dimensions et les coloris disponibles avant la commande.')
+  add(608,1,'Objets d’art en bronze · Trio de musiciens',35000,'Produit',null,'Trois figurines de musiciens en bronze proposées par l’atelier de Bouroum-Bouroum. Les finitions varient selon les pièces.')
+ }
+ if(n===8)add(607,1,'Bœuf zébu · Élevage de Guibaré',null,'Produit',null,'Échangez avec les éleveurs peuls de Guibaré au sujet des bovins disponibles, de leur âge, de leur poids et des modalités de visite de l’élevage.')
  if(n===5){
   add(603,1,'Casque de moto intégral',19500,'Produit',null,'Casque avec visière. Essayage sur place avant achat.',{art:'helmet'})
   add(604,1,'Moto utilitaire · 110 cm³',465000,'Produit',null,'Moto pour les trajets entre le village et le marché.',{art:'moto'})
@@ -578,7 +663,7 @@ const profiles=locationsBF.flatMap(([town,second,actor,more,cost,other,amount,la
  return pair
 })
 shops.push(...profiles)
-const featured=[202,203,104,114,102,103,312,205,108,121,125,603,123]
+const featured=[204,606,607,102,608,125,104,105,202,312,103,114,203,205,108,121,603,123]
 const rank=id=>featured.includes(id)?featured.indexOf(id):500
 products.sort((a,b)=>rank(a.id)-rank(b.id))
 function drawn(p,cls){
@@ -648,6 +733,7 @@ function photoCell(sheet,index,cls,label){
  return `<span class="asset photo-${sheet} ${cls}" data-photo="${sheet}-${index}" role="img" aria-label="${esc(label)}" style="--step:${100*cols}%;--px:${100*x/(cols-1)}%;--py:${100*y/(cols-1)}%"></span>`
 }
 function picture(p,cls='photo'){
+ if(ruralPhotos[p.id])return `<img class="${cls} rural-photo" src="${photoSource(ruralPhotos[p.id])}" alt="${esc(p.name)}" decoding="async" loading="lazy">`
  if(p.art)return drawn(p,cls)
  if(p.tab)return photoCell(p.tab,p.tab==='catalog'?9:p.sector,cls,p.name)
  if(p.field)return photoCell("farm",p.field,cls,p.name)
@@ -983,10 +1069,10 @@ for(const s of profiles){
  for(let j=0;j<90;j++){
   let dice=mix(s.id,j+5)
   if(j>0&&dice<.3)continue
-  const p=items[Math.floor(mix(s.id,j+150)*items.length)],q=p.kind==='Service'?1:1+Math.floor(mix(j,s.id+29)*4)
+  const p=items[Math.floor(mix(s.id,j+150)*items.length)],q=p.kind==='Service'||p.id===607?1:1+Math.floor(mix(j,s.id+29)*4)
   let name=buyers[1+Math.floor(mix(j+153,s.id)*(buyers.length-1))]
   if([107,104,102,105,103,108,125,311,312,305,123,106].includes(s.id)&&j===(s.id*3)%22)name=who
-  orders.push({sid:s.id,pid:p.id,ref:`F${s.id}-${100-j}`,date:dayKey(j),qty:q,total:(p.price??(5+Math.floor(25*dice))*5000)*q,name,status:j===0?0:j===1?1:2})
+  orders.push({sid:s.id,pid:p.id,ref:`F${s.id}-${100-j}`,date:dayKey(j),qty:q,total:(p.price??(p.id===607?325000:(5+Math.floor(25*dice))*5000))*q,name,status:j===0?0:j===1?1:2})
  }
  const recent=orders.filter(o=>o.sid===s.id&&o.status===2)
  for(let k=0;k<6+(s.id%8);k++){
@@ -1297,7 +1383,7 @@ function requireSession(resume,sid,pid,action='chat'){
 function authWindow(title,html,context){
  setModal(title,`<div class="access-ui">${html}<div class="access-error" role="alert" id="accessErr"></div><p class="access-note">Démo sur cet appareil · Utilisez des données et un mot de passe fictifs.</p></div>`,'auth-dialog')
  cancelAccess=context?.back||null
- $('modalBox').style.setProperty('--access-image','url("'+showcaseImages.heroes[0]+'")')
+ $('modalBox').style.setProperty('--access-image','url("'+photoSource(signInImage)+'")')
  $('accessSwitch').innerHTML='<button type="button" class="text-link" onclick="closeModal()">← Retour au marché</button>'
 }
 function authError(msg){const el=$('accessErr');if(el){el.textContent=msg;el.scrollIntoView({block:'nearest'})}}
