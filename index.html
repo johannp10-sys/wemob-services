@@ -402,6 +402,21 @@ img.rural-photo.detail-img{object-position:90% center}
 .access-ui #sampleShopBox select{margin-bottom:9px;font-size:15px;text-overflow:ellipsis}
 @media(max-width:380px){.mainhead .head-actions{gap:1px}#accountButton:not(.signed){padding-inline:7px;gap:3px}.demo-label{font-size:12px}}
 @media(max-width:330px){#accountButton:not(.signed) svg{display:none}}
+/* Mobile : mise en valeur ponctuelle des deux accès visiteurs. */
+@media (max-width:760px) and (prefers-reduced-motion:no-preference){
+  .topbar #welcome button{position:relative;isolation:isolate}
+  .topbar #welcome button::before{
+    content:"";position:absolute;inset:6px -2px;z-index:-1;pointer-events:none;
+    border-radius:5px;background:#ffcd60;opacity:0;
+    animation:wemobInvite 1.55s ease-in-out 3
+  }
+  .topbar #welcome:focus-within button::before,
+  .topbar #welcome button:active::before{animation:none}
+}
+@keyframes wemobInvite{
+  0%,100%{opacity:0}
+  40%,55%{opacity:1}
+}
 </style></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="store" viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5v3a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9zM5 15v5h14v-5M10 20v-6h4v6"/></symbol><symbol id="searchicon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></symbol><symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h2l3 13h12l3-9H5"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></symbol><symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-8 16-8 16 0"/></symbol><symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol><symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v7c0 6 8 10 8 10s8-4 8-10V5l-8-3zM8 12l3 3 5-6"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s8-7 8-13a8 8 0 1 0-16 0c0 6 8 13 8 13z"/><circle cx="12" cy="9" r="2"/></symbol></svg>
 
