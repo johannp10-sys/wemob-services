@@ -19,7 +19,7 @@ Un client peut par exemple rechercher du riz local à Bagré, consulter le prix 
 | Donner de la visibilité aux savoir-faire locaux | Présenter les produits et services des 25 secteurs d’activité, avec photos, prix, commune et province. |
 | Faciliter la recherche sur téléphone | Consulter les boutiques sans compte, filtrer les offres par activité et localité, économiser les données mobiles. |
 | Mettre les clients et les vendeurs en relation | Après connexion, échanger gratuitement par messagerie. Le client qui souhaite obtenir les coordonnées directes du vendeur peut payer ce service séparément. |
-| Faciliter les règlements | Permettre au client de régler le vendeur via Sank Money, partenaire financier du projet, et de retrouver la confirmation de l’opération. |
+| Faciliter les règlements | Permettre au client de régler le vendeur via Sank Money, moyen de paiement de Foire WEMOB, et de retrouver la confirmation de l’opération. |
 | Aider les vendeurs à gérer leur activité | Publier depuis leur tableau de bord, suivre les commandes, les visites, les favoris et les avis, puis comparer les ventes par période. |
 | Donner de la visibilité aux annonceurs | Réserver une bannière ou une fenêtre publicitaire et suivre les affichages et les clics de chaque campagne. |
 

@@ -554,10 +554,10 @@ img.rural-photo.detail-img{object-position:90% center}
 <div class="head-actions"><button class="iconbtn" id="accountButton" onclick="if(session)goProfile();else chooseProfile({prefer:'demo'})" aria-label="Mon espace"><svg><use href="#user"/></svg><span class="demo-label">Démo</span></button><button class="iconbtn" onclick="showFavorites()" aria-label="Favoris"><svg><use href="#heart"/></svg></button><button class="iconbtn" onclick="openCart()" aria-label="Ma sélection"><svg><use href="#cart"/></svg><span id="cartCount" class="pill-count">0</span></button></div></div></header>
 <nav class="nav"><div class="wrap nav-inner"><button class="nav-link" onclick="sectors(true)">☰ &nbsp; Tous les secteurs</button><button class="nav-link" onclick="browse()">Toutes les offres</button><button class="nav-link" onclick="browse(0,'Produit')">Produits</button><button class="nav-link" onclick="browse(0,'Service')">Services</button><button class="nav-link" onclick="browse(0,'','shopsSection')">Vitrines</button><button class="nav-link msg-link" onclick="goMessages()">Messages</button><button class="nav-link ad-link" onclick="showAdsEntry()">Publicité</button><button id="profileLink" class="nav-link" onclick="openAuth()">Mon espace</button></div></nav>
 <main class="wrap"><div id="homeScreen" class="screen active">
-<div class="hero-grid"><div class="hero"><div id="slides"></div><div class="dots" id="slideDots"></div></div><aside class="partner" aria-label="Partenaire financier Sank Money">
+<div class="hero-grid"><div class="hero"><div id="slides"></div><div class="dots" id="slideDots"></div></div><aside class="partner" aria-label="Moyen de paiement Sank Money">
   <div class="partner-art" aria-hidden="true"></div>
   <div class="partner-body">
-   <div class="partner-type">Partenaire financier</div>
+   <div class="partner-type">Moyen de paiement</div>
    <h2 class="sank-name"><span class="sank-icon" aria-hidden="true"></span>Sank Money</h2>
    <p>Achats et ventes<br>sur mobile</p>
    <small>Démo sans débit réel</small>
@@ -574,7 +574,7 @@ img.rural-photo.detail-img{object-position:90% center}
 
 <div class="screen" id="storeScreen"><div class="breadcrumb"><button onclick="goHome(false);scrollToId('productsSection')">Accueil</button> / Vitrines / <span id="crumbStore"></span></div><div class="storebar"><div id="storeHero" class="store-hero"></div><div class="store-header"><div id="storeLogo" class="store-logo"></div><div style="flex:1"><h1 id="storeName" style="margin:0 0 3px;font-size:26px"></h1><div id="storeDesc" class="store-desc"></div><div class="store-pills" id="storeMeta" style="margin-top:10px"></div></div><button class="btn" onclick="openCart()"><svg><use href="#cart"/></svg> Ma sélection <span id="storeCartCount">(0)</span></button></div></div><div class="section-head"><div><h2>Produits et services</h2><p>Sélectionnez les offres qui vous intéressent</p></div><button class="btn outline" onclick="contactFromStore()">Discuter gratuitement</button><span class="pill" id="storeNumber"></span></div><div id="publicActions"></div><div class="store-catalog"><aside class="sidebar"><h3>Dans cette vitrine</h3><button onclick="renderStoreProducts()">Toutes les offres</button><button onclick="openCart()">Ma sélection</button><button onclick="contactFromStore()">Discuter avec l’acteur</button><button onclick="goHome(false);scrollToId('productsSection')">Retour au marché</button></aside><div class="product-grid" id="storeProductGrid"></div></div><div id="publicReviews"></div></div><div id="dashboard" class="screen"></div></main><nav id="dock" aria-label="Navigation mobile"></nav>
 
-<div id="homeFooter"><div class="footer"><div class="wrap footergrid"><div><h4>Foire WEMOB</h4><p>La place de marché des producteurs, artisans et prestataires de nos communes.</p><small>Démonstration · Boutiques, implantations, achats et avis fictifs. Visuels du diaporama générés à titre illustratif. Aucun débit réel.</small></div><div id="contacts"><h4>Contacter WEMOB</h4><a href="tel:+22625509976">Téléphone · +226 25 50 99 76</a><a href="https://wa.me/22660410451" target="_blank" rel="noopener">WhatsApp · +226 60 41 04 51 ↗</a><a href="https://wa.me/22664585216" target="_blank" rel="noopener">WhatsApp · +226 64 58 52 16 ↗</a><a href="mailto:wemobservices@gmail.com">wemobservices@gmail.com</a></div><div><h4>Participer</h4><a href="#shopsSection" onclick="browse(0,'','shopsSection');return false">Découvrir les boutiques</a><a href="#" class="ad-link" onclick="showAdsEntry();return false">Espace annonceur</a><a href="https://sankmoney.com/" target="_blank" rel="noopener">Partenaire financier · Sank Money ↗</a></div></div></div>
+<div id="homeFooter"><div class="footer"><div class="wrap footergrid"><div><h4>Foire WEMOB</h4><p>La place de marché des producteurs, artisans et prestataires de nos communes.</p><small>Démonstration · Boutiques, implantations, achats et avis fictifs. Visuels du diaporama générés à titre illustratif. Aucun débit réel.</small></div><div id="contacts"><h4>Contacter WEMOB</h4><a href="tel:+22625509976">Téléphone · +226 25 50 99 76</a><a href="https://wa.me/22660410451" target="_blank" rel="noopener">WhatsApp · +226 60 41 04 51 ↗</a><a href="https://wa.me/22664585216" target="_blank" rel="noopener">WhatsApp · +226 64 58 52 16 ↗</a><a href="mailto:wemobservices@gmail.com">wemobservices@gmail.com</a></div><div><h4>Participer</h4><a href="#shopsSection" onclick="browse(0,'','shopsSection');return false">Découvrir les boutiques</a><a href="#" class="ad-link" onclick="showAdsEntry();return false">Espace annonceur</a><a href="https://sankmoney.com/" target="_blank" rel="noopener">Moyen de paiement · Sank Money ↗</a></div></div></div>
 <footer class="site-signature"><div class="wrap">Foire WEMOB est un produit de WEMOB SERVICES SARL.</div>
 <div class="wrap site-credit">Copyright © 2026 · Conception Bits Genius Sarl</div></footer></div>
 
@@ -1811,7 +1811,7 @@ function joinChoice(r,ctx){
 
 function sankStep(r){
  if(r==='ad')return ''
- return `<div class="sank-step"><div><span class="sank-icon" aria-hidden="true"></span><b>Sank Money</b><small>Partenaire financier</small></div>
+ return `<div class="sank-step"><div><span class="sank-icon" aria-hidden="true"></span><b>Sank Money</b><small>Moyen de paiement</small></div>
  ${r==='client'?`<label for="sankChoice">Compte requis pour payer sur Foire WEMOB</label>
  <select class="field" id="sankChoice" required>
  <option value="">Choisir une option</option>
@@ -1831,7 +1831,7 @@ function sankBadge(){
 function sankDetail(){
  if(!sankLinked())return
  const info=isRole('seller')?'Votre boutique reçoit les paiements des clients sur votre compte Sank Money existant.':'Ce compte sert à payer vos achats et, si vous le souhaitez, à débloquer les coordonnées d’un vendeur. Les discussions restent gratuites.'
- setModal('Mon compte de paiement',`<div class="pay-info"><div class="sank-name"><span class="sank-icon" aria-hidden="true"></span>Sank Money</div><p>Partenaire financier de Foire WEMOB</p></div>
+ setModal('Mon compte de paiement',`<div class="pay-info"><div class="sank-name"><span class="sank-icon" aria-hidden="true"></span>Sank Money</div><p>Moyen de paiement de Foire WEMOB</p></div>
  <h3>${esc(profileName())}</h3><p>${info}</p><div class="notice">${sankMode()==='new'?'Création et association simulées.':'Association simulée d’un compte existant.'} Aucun compte réel n’a été créé ou associé.</div>${simulatedPayments()}<p class="subtle">Ne saisissez jamais votre code secret Sank Money sur Foire WEMOB.</p><button type="button" class="btn full" onclick="closeModal()">Fermer</button>`)
 }
 
